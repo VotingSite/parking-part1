@@ -1,0 +1,314 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Modern Cyber Theme Design System - All colors MUST be HSL */
+
+@layer base {
+  :root {
+    --background: 240 10% 4%;
+    --foreground: 210 40% 95%;
+
+    --card: 240 10% 6%;
+    --card-foreground: 210 40% 95%;
+
+    --popover: 240 10% 6%;
+    --popover-foreground: 210 40% 95%;
+
+    --primary: 271 81% 56%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 271 91% 75%;
+    --primary-dark: 271 81% 40%;
+
+    --secondary: 240 10% 8%;
+    --secondary-foreground: 210 40% 85%;
+
+    --muted: 240 10% 8%;
+    --muted-foreground: 240 5% 65%;
+
+    --accent: 177 70% 41%;
+    --accent-foreground: 0 0% 100%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 10% 12%;
+    --input: 240 10% 12%;
+    --ring: 271 81% 56%;
+
+    --radius: 16px;
+
+    /* Cyber Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(271 81% 56%) 0%, hsl(271 91% 65%) 50%, hsl(177 70% 41%) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(240 10% 8%) 0%, hsl(240 10% 12%) 100%);
+    --gradient-success: linear-gradient(135deg, hsl(142 76% 36%) 0%, hsl(177 70% 41%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(240 10% 6%) 0%, hsl(240 10% 8%) 100%);
+    --gradient-glow: linear-gradient(135deg, hsl(271 81% 56% / 0.1) 0%, hsl(177 70% 41% / 0.1) 100%);
+    
+    /* Neon Shadows & Glows */
+    --shadow-sm: 0 2px 8px hsl(271 81% 56% / 0.15);
+    --shadow-md: 0 8px 25px hsl(271 81% 56% / 0.2);
+    --shadow-lg: 0 25px 50px hsl(271 81% 56% / 0.25);
+    --glow-primary: 0 0 20px hsl(271 81% 56% / 0.5);
+    --glow-accent: 0 0 20px hsl(177 70% 41% / 0.5);
+    --glow-card: 0 0 30px hsl(271 81% 56% / 0.1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .light {
+    --background: 0 0% 100%;
+    --foreground: 210 40% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 40% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 40% 15%;
+
+    --primary: 271 81% 56%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 271 91% 75%;
+    --primary-dark: 271 81% 40%;
+
+    --secondary: 240 5% 96%;
+    --secondary-foreground: 210 40% 25%;
+
+    --muted: 240 5% 96%;
+    --muted-foreground: 240 4% 46%;
+
+    --accent: 177 70% 41%;
+    --accent-foreground: 0 0% 100%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 6% 90%;
+    --input: 240 6% 90%;
+    --ring: 271 81% 56%;
+
+    /* Light mode gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(271 81% 56%) 0%, hsl(271 91% 65%) 50%, hsl(177 70% 41%) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(240 5% 98%) 0%, hsl(240 5% 96%) 100%);
+    --gradient-success: linear-gradient(135deg, hsl(142 76% 36%) 0%, hsl(177 70% 41%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%) 0%, hsl(240 5% 98%) 100%);
+    --gradient-glow: linear-gradient(135deg, hsl(271 81% 56% / 0.05) 0%, hsl(177 70% 41% / 0.05) 100%);
+    
+    /* Light shadows */
+    --shadow-sm: 0 2px 8px hsl(271 81% 56% / 0.1);
+    --shadow-md: 0 8px 25px hsl(271 81% 56% / 0.15);
+    --shadow-lg: 0 25px 50px hsl(271 81% 56% / 0.2);
+    --glow-primary: 0 0 20px hsl(271 81% 56% / 0.3);
+    --glow-accent: 0 0 20px hsl(177 70% 41% / 0.3);
+    --glow-card: 0 0 30px hsl(271 81% 56% / 0.08);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    background-image:
+      radial-gradient(circle at 20% 80%, hsl(271 81% 56% / 0.1) 0%, transparent 50%),
+      radial-gradient(circle at 80% 20%, hsl(177 70% 41% / 0.1) 0%, transparent 50%);
+    background-attachment: fixed;
+  }
+
+  .light body {
+    background-image: none;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-muted;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-primary rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-primary-dark;
+  }
+}
+
+/* Animation Keyframes */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: var(--glow-primary); }
+  50% { box-shadow: var(--glow-primary), var(--glow-accent); }
+}
+
+@keyframes slide-in-right {
+  from { transform: translateX(100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes slide-in-left {
+  from { transform: translateX(-100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes slide-in-up {
+  from { transform: translateY(100%); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes slide-in-down {
+  from { transform: translateY(-100%); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scale-in {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes bounce-in {
+  0% { transform: scale(0.3); opacity: 0; }
+  50% { transform: scale(1.05); }
+  70% { transform: scale(0.9); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200px 0; }
+  100% { background-position: calc(200px + 100%) 0; }
+}
+
+/* Animation Classes */
+@layer utilities {
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  .animate-pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+
+  .animate-slide-in-right {
+    animation: slide-in-right 0.5s ease-out;
+  }
+
+  .animate-slide-in-left {
+    animation: slide-in-left 0.5s ease-out;
+  }
+
+  .animate-slide-in-up {
+    animation: slide-in-up 0.5s ease-out;
+  }
+
+  .animate-slide-in-down {
+    animation: slide-in-down 0.5s ease-out;
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.6s ease-out;
+  }
+
+  .animate-scale-in {
+    animation: scale-in 0.4s ease-out;
+  }
+
+  .animate-bounce-in {
+    animation: bounce-in 0.6s ease-out;
+  }
+
+  .animate-shimmer {
+    background: linear-gradient(90deg, transparent, hsl(var(--primary) / 0.1), transparent);
+    background-size: 200px 100%;
+    animation: shimmer 2s infinite;
+  }
+
+  /* Hover Effects */
+  .hover-glow {
+    transition: all 0.3s ease;
+  }
+
+  .hover-glow:hover {
+    box-shadow: var(--glow-primary);
+    transform: translateY(-2px);
+  }
+
+  .hover-scale {
+    transition: transform 0.2s ease;
+  }
+
+  .hover-scale:hover {
+    transform: scale(1.05);
+  }
+
+  .hover-lift {
+    transition: all 0.3s ease;
+  }
+
+  .hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+  }
+
+  /* Glass Effect */
+  .glass {
+    background: hsl(var(--card) / 0.8);
+    backdrop-filter: blur(10px);
+    border: 1px solid hsl(var(--border) / 0.3);
+  }
+
+  /* Gradient Text */
+  .gradient-text {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
